@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-tempmon\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-31 01:29+0000\n"
+"POT-Creation-Date: 2026-11-29 23:41+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -16,6 +16,9 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+
+msgid "Celsius (°C)"
+msgstr ""
 
 msgid "Chart"
 msgstr ""
@@ -32,7 +35,7 @@ msgstr ""
 msgid "Dashboard widget"
 msgstr ""
 
-msgid "Divide raw output by this value to get degrees Celsius. Use 1000 for millidegrees (e.g. thermal_zone), 1 if the script already outputs Celsius."
+msgid "Divide raw output by this value to get the selected unit. Use 1000 for millidegrees (e.g. thermal_zone), 1 if the script already outputs the final value."
 msgstr ""
 
 msgid "Divisor"
@@ -44,6 +47,9 @@ msgstr ""
 msgid "Edit"
 msgstr ""
 
+msgid "Fahrenheit (°F)"
+msgstr ""
+
 msgid "Group"
 msgstr ""
 
@@ -53,7 +59,10 @@ msgstr ""
 msgid "Label shown on the dashboard widget and performance chart."
 msgstr ""
 
-msgid "Must output a raw numeric value. Divide by the divisor below to get degrees Celsius."
+msgid "Millivolts (mV)"
+msgstr ""
+
+msgid "Must output a raw numeric value. Divide by the divisor below to convert it to the selected unit."
 msgstr ""
 
 msgid "Name"
@@ -71,7 +80,13 @@ msgstr ""
 msgid "Path where the temperature script will be written. Example - /usr/sbin/cputemp1"
 msgstr ""
 
+msgid "Percent (%)"
+msgstr ""
+
 msgid "Performance chart"
+msgstr ""
+
+msgid "RPM"
 msgstr ""
 
 msgid "Script"
@@ -92,7 +107,16 @@ msgstr ""
 msgid "Type a new group name here to create one. Overrides the selection above. Use letters, numbers, spaces and hyphens only."
 msgstr ""
 
+msgid "Unit"
+msgstr ""
+
+msgid "Unit the converted value is measured in. Shown next to the reading on the dashboard, sensor list and performance chart."
+msgstr ""
+
 msgid "Updated sensor."
+msgstr ""
+
+msgid "Volts (V)"
 msgstr ""
 
 msgid "Widget"
