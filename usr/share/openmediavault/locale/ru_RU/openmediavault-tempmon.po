@@ -3,13 +3,17 @@
 # This file is distributed under the same license as the openmediavault-tempmon package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Дмитрий <bardimnik@rambler.ru>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-tempmon\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-24 12:02+0000\n"
+"POT-Creation-Date: 2026-11-29 23:41+0000\n"
 "PO-Revision-Date: 2026-03-24 12:05+0000\n"
+"Last-Translator: Дмитрий <bardimnik@rambler.ru>, 2026\n"
 "Language-Team: Russian (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/ru/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -17,99 +21,141 @@ msgstr ""
 "Language: ru\n"
 "Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14)? 2 : 3);\n"
 
+msgid "Celsius (°C)"
+msgstr "Градусы Цельсия (°C)"
+
 msgid "Chart"
-msgstr ""
+msgstr "График"
 
 msgid "Create"
-msgstr ""
+msgstr "Создать"
 
 msgid "Created sensor."
-msgstr ""
+msgstr "Датчик создан."
 
 msgid "Current"
-msgstr ""
+msgstr "Текущая"
 
 msgid "Dashboard widget"
-msgstr ""
+msgstr "Виджет дашборда"
 
 msgid ""
-"Divide raw output by this value to get degrees Celsius. Use 1000 for "
-"millidegrees (e.g. thermal_zone), 1 if the script already outputs Celsius."
+"Divide raw output by this value to get the selected unit. Use 1000 for "
+"millidegrees (e.g. thermal_zone), 1 if the script already outputs the final "
+"value."
 msgstr ""
+"Разделите сырой вывод на это значение, чтобы получить выбранную единицу. "
+"Используйте 1000 для миллиградусов (например, thermal_zone), 1, если скрипт "
+"уже выводит конечное значение."
 
 msgid "Divisor"
-msgstr ""
+msgstr "Делитель"
 
 msgid "Docs"
-msgstr ""
+msgstr "Документация"
 
 msgid "Edit"
-msgstr ""
+msgstr "Изменить"
+
+msgid "Fahrenheit (°F)"
+msgstr "Градусы Фаренгейта (°F)"
 
 msgid "Group"
-msgstr ""
+msgstr "Группа"
 
 msgid "Include in the performance statistics page."
-msgstr ""
+msgstr "Включать в страницу статистики производительности."
 
 msgid "Label shown on the dashboard widget and performance chart."
-msgstr ""
+msgstr "Подпись на виджете дашборда и графике производительности."
+
+msgid "Millivolts (mV)"
+msgstr "Милливольты (мВ)"
 
 msgid ""
-"Must output a raw numeric value. Divide by the divisor below to get degrees "
-"Celsius."
+"Must output a raw numeric value. Divide by the divisor below to convert it "
+"to the selected unit."
 msgstr ""
+"Скрипт должен выводить сырое числовое значение. Разделите значение на "
+"делитель, указанный ниже, чтобы преобразовать его в выбранную единицу."
 
 msgid "Name"
-msgstr ""
+msgstr "Имя"
 
 msgid "New group name"
-msgstr ""
+msgstr "Имя новой группы"
 
 msgid "None (individual gauge)"
-msgstr ""
+msgstr "Нет (отдельный индикатор)"
 
 msgid "Only letters, numbers, spaces and hyphens are allowed."
-msgstr ""
+msgstr "Разрешены только буквы, цифры, пробелы и дефисы."
 
 msgid ""
 "Path where the temperature script will be written. Example - "
 "/usr/sbin/cputemp1"
 msgstr ""
+"Путь, куда будет записан скрипт температуры. Пример: /usr/sbin/cputemp1"
+
+msgid "Percent (%)"
+msgstr "Проценты (%)"
 
 msgid "Performance chart"
-msgstr ""
+msgstr "График производительности"
+
+msgid "RPM"
+msgstr "RPM"
 
 msgid "Script"
-msgstr ""
+msgstr "Скрипт"
 
 msgid "Script path"
-msgstr ""
+msgstr "Путь к скрипту"
 
 msgid ""
 "Sensors sharing the same group name are combined into one multi-reading "
 "widget and chart. Select an existing group, or leave empty and type a new "
 "name below."
 msgstr ""
+"Датчики с одинаковым именем группы объединяются в один комбинированный "
+"виджет и график с несколькими показаниями. Выберите существующую группу или "
+"оставьте пустым и введите новое имя ниже."
 
 msgid ""
 "Show a gauge widget on the dashboard (ungrouped) or include in the group's "
 "combined widget."
 msgstr ""
+"Показывать виджет-индикатор на дашборде (без группы) или включать в "
+"комбинированный виджет группы."
 
 msgid "Temp Monitor"
-msgstr ""
+msgstr "Контроль температуры"
 
 msgid ""
 "Type a new group name here to create one. Overrides the selection above. Use"
 " letters, numbers, spaces and hyphens only."
 msgstr ""
+"Введите здесь имя новой группы для её создания. Имеет приоритет над выбором "
+"выше. Только буквы, цифры, пробелы и дефисы."
+
+msgid "Unit"
+msgstr "Единица"
+
+msgid ""
+"Unit the converted value is measured in. Shown next to the reading on the "
+"dashboard, sensor list and performance chart."
+msgstr ""
+"Единица измерения преобразованного значения. Отображается рядом с показанием"
+" на дашборде, в списке датчиков и на графике производительности."
 
 msgid "Updated sensor."
-msgstr ""
+msgstr "Датчик обновлён."
+
+msgid "Volts (V)"
+msgstr "Вольты (В)"
 
 msgid "Widget"
-msgstr ""
+msgstr "Виджет"
 
 msgid "omv-extras.org wiki"
-msgstr ""
+msgstr "Вики omv-extras.org"

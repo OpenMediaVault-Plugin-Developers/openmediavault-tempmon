@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-tempmon\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-24 12:02+0000\n"
+"POT-Creation-Date: 2026-11-29 23:41+0000\n"
 "PO-Revision-Date: 2026-03-24 12:05+0000\n"
 "Last-Translator: kochin <kochinc@outlook.com>, 2026\n"
 "Language-Team: Chinese (Taiwan) (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/zh_TW/)\n"
@@ -20,6 +20,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh_TW\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Celsius (°C)"
+msgstr ""
 
 msgid "Chart"
 msgstr "圖表"
@@ -37,11 +40,10 @@ msgid "Dashboard widget"
 msgstr "儀表板小工具"
 
 msgid ""
-"Divide raw output by this value to get degrees Celsius. Use 1000 for "
-"millidegrees (e.g. thermal_zone), 1 if the script already outputs Celsius."
+"Divide raw output by this value to get the selected unit. Use 1000 for "
+"millidegrees (e.g. thermal_zone), 1 if the script already outputs the final "
+"value."
 msgstr ""
-"將原始輸出值除以這個數值來得到攝氏度數。若輸出值為攝氏毫度，則使用 1000 (例如：thermal_zone)，若腳本程式輸出值已經是攝氏，則使用 "
-"1。"
 
 msgid "Divisor"
 msgstr "除數"
@@ -52,6 +54,9 @@ msgstr "說明文件"
 msgid "Edit"
 msgstr "編輯"
 
+msgid "Fahrenheit (°F)"
+msgstr ""
+
 msgid "Group"
 msgstr "群組"
 
@@ -61,10 +66,13 @@ msgstr "包括入效能統計頁。"
 msgid "Label shown on the dashboard widget and performance chart."
 msgstr "顯示於儀表板小工具和效能圖表上的標記。"
 
+msgid "Millivolts (mV)"
+msgstr ""
+
 msgid ""
-"Must output a raw numeric value. Divide by the divisor below to get degrees "
-"Celsius."
-msgstr "必須輸出一個原始數值。除以下面的除數來得到攝氏度數。"
+"Must output a raw numeric value. Divide by the divisor below to convert it "
+"to the selected unit."
+msgstr ""
 
 msgid "Name"
 msgstr "名稱"
@@ -83,8 +91,14 @@ msgid ""
 "/usr/sbin/cputemp1"
 msgstr "此溫度腳本程式將被寫進的路徑。例如：/usr/sbin/cputemp1"
 
+msgid "Percent (%)"
+msgstr ""
+
 msgid "Performance chart"
 msgstr "效能圖表"
+
+msgid "RPM"
+msgstr ""
 
 msgid "Script"
 msgstr "腳本程式"
@@ -111,8 +125,19 @@ msgid ""
 " letters, numbers, spaces and hyphens only."
 msgstr "鍵入一個新群組名稱來建立群組。會覆蓋掉前一項的選擇。只能使用字母、數字、空格及連字符。"
 
+msgid "Unit"
+msgstr ""
+
+msgid ""
+"Unit the converted value is measured in. Shown next to the reading on the "
+"dashboard, sensor list and performance chart."
+msgstr ""
+
 msgid "Updated sensor."
 msgstr "已更新感測器。"
+
+msgid "Volts (V)"
+msgstr ""
 
 msgid "Widget"
 msgstr "小工具"

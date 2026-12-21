@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-tempmon\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-24 12:02+0000\n"
+"POT-Creation-Date: 2026-11-29 23:41+0000\n"
 "PO-Revision-Date: 2026-03-24 12:05+0000\n"
 "Last-Translator: BoneNI, 2026\n"
 "Language-Team: Lao (Laos) (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/lo_LA/)\n"
@@ -20,6 +20,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: lo_LA\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Celsius (°C)"
+msgstr ""
 
 msgid "Chart"
 msgstr "ແຜນພູມ"
@@ -37,11 +40,10 @@ msgid "Dashboard widget"
 msgstr "ວິດເຈັດໜ້າຄວບຄຸມ"
 
 msgid ""
-"Divide raw output by this value to get degrees Celsius. Use 1000 for "
-"millidegrees (e.g. thermal_zone), 1 if the script already outputs Celsius."
+"Divide raw output by this value to get the selected unit. Use 1000 for "
+"millidegrees (e.g. thermal_zone), 1 if the script already outputs the final "
+"value."
 msgstr ""
-"ຫານຄ່າທີ່ໄດ້ຮັບດ້ວຍຄ່ານີ້ເພື່ອໃຫ້ໄດ້ອົງສາເຊວຊຽດ. ໃຊ້ 1000 ສຳລັບມິນລິອົງສາ "
-"(ຕົວຢ່າງ: thermal_zone), ຫຼື ໃຊ້ 1 ຖ້າສະຄຣິບສົ່ງຄ່າເປັນອົງສາເຊວຊຽດຢູ່ແລ້ວ."
 
 msgid "Divisor"
 msgstr "ຕົວຫານ"
@@ -52,6 +54,9 @@ msgstr "ເອກະສານ"
 msgid "Edit"
 msgstr "ແກ້ໄຂ"
 
+msgid "Fahrenheit (°F)"
+msgstr ""
+
 msgid "Group"
 msgstr "ກຸ່ມ"
 
@@ -61,12 +66,13 @@ msgstr "ລວມໄວ້ໃນໜ້າສະຖິຕິປະສິດທິ
 msgid "Label shown on the dashboard widget and performance chart."
 msgstr "ປ້າຍຊື່ທີ່ຈະສະແດງໃນວິດເຈັດໜ້າຄວບຄຸມ ແລະ ແຜນພູມປະສິດທິພາບ."
 
-msgid ""
-"Must output a raw numeric value. Divide by the divisor below to get degrees "
-"Celsius."
+msgid "Millivolts (mV)"
 msgstr ""
-"ຕ້ອງສົ່ງຄ່າອອກມາເປັນຕົວເລກເທົ່ານັ້ນ. "
-"ຫານດ້ວຍຕົວຫານຂ້າງລຸ່ມເພື່ອໃຫ້ໄດ້ອົງສາເຊວຊຽດ."
+
+msgid ""
+"Must output a raw numeric value. Divide by the divisor below to convert it "
+"to the selected unit."
+msgstr ""
 
 msgid "Name"
 msgstr "ຊື່"
@@ -87,8 +93,14 @@ msgid ""
 "/usr/sbin/cputemp1"
 msgstr "ເສັ້ນທາງທີ່ຈະຂຽນສະຄຣິບອຸນຫະພູມໄວ້. ຕົວຢ່າງ - /usr/sbin/cputemp1"
 
+msgid "Percent (%)"
+msgstr ""
+
 msgid "Performance chart"
 msgstr "ແຜນພູມປະສິດທິພາບ"
+
+msgid "RPM"
+msgstr ""
 
 msgid "Script"
 msgstr "ສະຄຣິບ"
@@ -121,8 +133,19 @@ msgstr ""
 "ພິມຊື່ກຸ່ມໃໝ່ທີ່ນີ້ເພື່ອສ້າງ. ຈະແທນທີ່ການເລືອກຂ້າງເທິງ. ໃຊ້ສະເພາະ ຕົວອັກສອນ,"
 " ຕົວເລກ, ຍະຫວ່າງ ແລະ ເຄື່ອງໝາຍຂີດຕໍ່ ເທົ່ານັ້ນ."
 
+msgid "Unit"
+msgstr ""
+
+msgid ""
+"Unit the converted value is measured in. Shown next to the reading on the "
+"dashboard, sensor list and performance chart."
+msgstr ""
+
 msgid "Updated sensor."
 msgstr "ອັບເດດເຊັນເຊີແລ້ວ."
+
+msgid "Volts (V)"
+msgstr ""
 
 msgid "Widget"
 msgstr "ວິດເຈັດ"

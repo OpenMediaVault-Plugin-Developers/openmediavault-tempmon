@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-tempmon\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-24 12:02+0000\n"
+"POT-Creation-Date: 2026-11-29 23:41+0000\n"
 "PO-Revision-Date: 2026-03-24 12:05+0000\n"
 "Last-Translator: songming <by@songming.me>, 2026\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/zh_CN/)\n"
@@ -20,6 +20,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh_CN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Celsius (°C)"
+msgstr "摄氏度 (°C)"
 
 msgid "Chart"
 msgstr "图表"
@@ -37,10 +40,12 @@ msgid "Dashboard widget"
 msgstr "仪表盘小部件"
 
 msgid ""
-"Divide raw output by this value to get degrees Celsius. Use 1000 for "
-"millidegrees (e.g. thermal_zone), 1 if the script already outputs Celsius."
+"Divide raw output by this value to get the selected unit. Use 1000 for "
+"millidegrees (e.g. thermal_zone), 1 if the script already outputs the final "
+"value."
 msgstr ""
-"将原始输出除以此值以获得摄氏度。如果使用毫摄氏度（例如 thermal_zone），请使用 1000；如果脚本输出已经是摄氏度，则使用 1 。"
+"将原始输出值除以此数值，即可得到目标单位下的数值。若单位为“毫度”（例如 thermal_zone），则除以 1000；若脚本输出的已是最终数值，则除以"
+" 1。"
 
 msgid "Divisor"
 msgstr "除数"
@@ -51,6 +56,9 @@ msgstr "文档"
 msgid "Edit"
 msgstr "编辑"
 
+msgid "Fahrenheit (°F)"
+msgstr "华氏度 (°F)"
+
 msgid "Group"
 msgstr "组"
 
@@ -60,10 +68,13 @@ msgstr "包括在性能统计页面中。"
 msgid "Label shown on the dashboard widget and performance chart."
 msgstr "在仪表盘小部件和性能图表上显示的标签。"
 
+msgid "Millivolts (mV)"
+msgstr "毫伏 (mV)"
+
 msgid ""
-"Must output a raw numeric value. Divide by the divisor below to get degrees "
-"Celsius."
-msgstr "必须输出一个原始数值。除以下面的除数以获得摄氏度。"
+"Must output a raw numeric value. Divide by the divisor below to convert it "
+"to the selected unit."
+msgstr "必须输出原始数值。除以下除数，即可将其转换为所选单位。"
 
 msgid "Name"
 msgstr "名称"
@@ -82,8 +93,14 @@ msgid ""
 "/usr/sbin/cputemp1"
 msgstr "将写入温度脚本的路径。例如 - /usr/sbin/cputemp1"
 
+msgid "Percent (%)"
+msgstr "百分比 (%)"
+
 msgid "Performance chart"
 msgstr "性能图表"
+
+msgid "RPM"
+msgstr "RPM"
 
 msgid "Script"
 msgstr "脚本"
@@ -110,8 +127,19 @@ msgid ""
 " letters, numbers, spaces and hyphens only."
 msgstr "在此输入一个新的组名以创建一个新组。这会覆盖上方的选择。只能使用字母、数字、空格和连字符。"
 
+msgid "Unit"
+msgstr "单位"
+
+msgid ""
+"Unit the converted value is measured in. Shown next to the reading on the "
+"dashboard, sensor list and performance chart."
+msgstr "转换后数值所采用的计量单位。该单位会显示在仪表盘、传感器列表及性能图表中的读数旁边。"
+
 msgid "Updated sensor."
 msgstr "更新传感器。"
+
+msgid "Volts (V)"
+msgstr "伏特 (V)"
 
 msgid "Widget"
 msgstr "小部件"

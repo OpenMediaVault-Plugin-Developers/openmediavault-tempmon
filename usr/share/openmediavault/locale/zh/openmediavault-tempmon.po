@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-tempmon\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-24 12:02+0000\n"
+"POT-Creation-Date: 2026-11-29 23:41+0000\n"
 "PO-Revision-Date: 2026-03-24 12:05+0000\n"
 "Last-Translator: irrelevant91, 2026\n"
 "Language-Team: Chinese (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/zh/)\n"
@@ -20,6 +20,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Celsius (°C)"
+msgstr ""
 
 msgid "Chart"
 msgstr "图表"
@@ -37,10 +40,10 @@ msgid "Dashboard widget"
 msgstr "仪表盘组件"
 
 msgid ""
-"Divide raw output by this value to get degrees Celsius. Use 1000 for "
-"millidegrees (e.g. thermal_zone), 1 if the script already outputs Celsius."
+"Divide raw output by this value to get the selected unit. Use 1000 for "
+"millidegrees (e.g. thermal_zone), 1 if the script already outputs the final "
+"value."
 msgstr ""
-"将原始输出除以此值以得到摄氏度值。若输出值单位为千分之一摄氏度（如 thermal_zone），则设置为1000。若脚本原本就输出摄氏度，则设置为1。"
 
 msgid "Divisor"
 msgstr "除数"
@@ -51,6 +54,9 @@ msgstr "文档"
 msgid "Edit"
 msgstr "编辑"
 
+msgid "Fahrenheit (°F)"
+msgstr ""
+
 msgid "Group"
 msgstr "组"
 
@@ -60,10 +66,13 @@ msgstr "在性能统计页中包括。"
 msgid "Label shown on the dashboard widget and performance chart."
 msgstr "在仪表盘组件和性能统计图表中显示的标签。"
 
+msgid "Millivolts (mV)"
+msgstr ""
+
 msgid ""
-"Must output a raw numeric value. Divide by the divisor below to get degrees "
-"Celsius."
-msgstr "需输出一个原始数值。除以除数以得到摄氏度值。"
+"Must output a raw numeric value. Divide by the divisor below to convert it "
+"to the selected unit."
+msgstr ""
 
 msgid "Name"
 msgstr "名称"
@@ -82,8 +91,14 @@ msgid ""
 "/usr/sbin/cputemp1"
 msgstr "写入温度脚本的路径，如 /usr/sbin/cputemp1"
 
+msgid "Percent (%)"
+msgstr ""
+
 msgid "Performance chart"
 msgstr "性能图表"
+
+msgid "RPM"
+msgstr ""
 
 msgid "Script"
 msgstr "脚本"
@@ -110,8 +125,19 @@ msgid ""
 " letters, numbers, spaces and hyphens only."
 msgstr "在此处键入新组名以创建新组。此设置会覆盖上方的选择。仅可使用字母、数字、空格与连字符。"
 
+msgid "Unit"
+msgstr ""
+
+msgid ""
+"Unit the converted value is measured in. Shown next to the reading on the "
+"dashboard, sensor list and performance chart."
+msgstr ""
+
 msgid "Updated sensor."
 msgstr "传感器已更新。"
+
+msgid "Volts (V)"
+msgstr ""
 
 msgid "Widget"
 msgstr "组件"

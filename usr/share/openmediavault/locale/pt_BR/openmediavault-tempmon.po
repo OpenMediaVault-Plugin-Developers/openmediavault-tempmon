@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-tempmon\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-24 12:02+0000\n"
+"POT-Creation-Date: 2026-11-29 23:41+0000\n"
 "PO-Revision-Date: 2026-03-24 12:05+0000\n"
 "Last-Translator: Marcelo Esteves <marcelopge@gmail.com>, 2026\n"
 "Language-Team: Portuguese (Brazil) (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/pt_BR/)\n"
@@ -21,6 +21,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: pt_BR\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+msgid "Celsius (°C)"
+msgstr ""
 
 msgid "Chart"
 msgstr "Gráfico"
@@ -38,12 +41,10 @@ msgid "Dashboard widget"
 msgstr "Widget do painel"
 
 msgid ""
-"Divide raw output by this value to get degrees Celsius. Use 1000 for "
-"millidegrees (e.g. thermal_zone), 1 if the script already outputs Celsius."
+"Divide raw output by this value to get the selected unit. Use 1000 for "
+"millidegrees (e.g. thermal_zone), 1 if the script already outputs the final "
+"value."
 msgstr ""
-"Divida o valor bruto por este valor para obter graus Celsius. Utilize 1000 "
-"para milidegraus (ex. thermal_zone) ou 1 se o script já apresentar os "
-"resultados em graus Celsius."
 
 msgid "Divisor"
 msgstr "Divisor"
@@ -54,6 +55,9 @@ msgstr "Documentos"
 msgid "Edit"
 msgstr "Editar"
 
+msgid "Fahrenheit (°F)"
+msgstr ""
+
 msgid "Group"
 msgstr "Grupo"
 
@@ -63,12 +67,13 @@ msgstr "Incluir na página de estatísticas de desempenho."
 msgid "Label shown on the dashboard widget and performance chart."
 msgstr "Rótulo apresentado no widget do painel e no gráfico de desempenho."
 
-msgid ""
-"Must output a raw numeric value. Divide by the divisor below to get degrees "
-"Celsius."
+msgid "Millivolts (mV)"
 msgstr ""
-"Deve apresentar um valor numérico bruto. Divida pelo divisor abaixo para "
-"obter os graus Celsius."
+
+msgid ""
+"Must output a raw numeric value. Divide by the divisor below to convert it "
+"to the selected unit."
+msgstr ""
 
 msgid "Name"
 msgstr "Nome"
@@ -89,8 +94,14 @@ msgstr ""
 "Caminho onde o script de temperatura será gravado. Exemplo: "
 "/usr/sbin/cputemp1"
 
+msgid "Percent (%)"
+msgstr ""
+
 msgid "Performance chart"
 msgstr "Gráfico de desempenho"
+
+msgid "RPM"
+msgstr ""
 
 msgid "Script"
 msgstr "Script"
@@ -124,8 +135,19 @@ msgstr ""
 "Digite aqui o nome de um novo grupo para o criar. Substitui a seleção acima."
 " Utilize apenas letras, números, espaços e hífens."
 
+msgid "Unit"
+msgstr ""
+
+msgid ""
+"Unit the converted value is measured in. Shown next to the reading on the "
+"dashboard, sensor list and performance chart."
+msgstr ""
+
 msgid "Updated sensor."
 msgstr "Sensor atualizado."
+
+msgid "Volts (V)"
+msgstr ""
 
 msgid "Widget"
 msgstr "Widget"
