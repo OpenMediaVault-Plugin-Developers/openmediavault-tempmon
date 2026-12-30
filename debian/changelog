@@ -1,3 +1,9 @@
+openmediavault-tempmon (8.0.6) stable; urgency=low
+
+  * Add live dashboard widget
+
+ -- OpenMediaVault Plugin Developers <plugins@omv-extras.org>  Wed, 30 Dec 2026 12:09:57 +0000
+
 openmediavault-tempmon (8.0.5) stable; urgency=low
 
   * Add per-sensor unit selector (Celsius, Fahrenheit, RPM, Volts) shown
