@@ -19,7 +19,7 @@ data:
     displayValue: true
     label:
       formatter: template
-      formatterConfig: "{% raw %}{{ value | tofixed(1) }}{% endraw %} {{ unit_labels.get(sensors[0].unit | default('C'), sensors[0].unit | default('C')) }}"
+      formatterConfig: "{% raw %}{% if value == value %}{{ value | tofixed(1) }}{% endraw %} {{ unit_labels.get(sensors[0].unit | default('C'), sensors[0].unit | default('C')) }}{% raw %}{% else %}No reading{% endif %}{% endraw %}"
 {% else %}
     displayValue: false
     legend:

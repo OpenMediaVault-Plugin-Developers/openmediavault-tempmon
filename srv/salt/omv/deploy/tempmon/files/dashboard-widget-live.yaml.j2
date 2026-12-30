@@ -1,0 +1,28 @@
+{%- set unit_labels = {'C': '°C', 'F': '°F', 'RPM': 'RPM', 'V': 'V', 'mV': 'mV', '%': '%'} %}
+{%- set colors = ["#5dacdf", "#f78f00", "#4cd964", "#e0559f", "#9b59b6", "#1abc9c", "#ff3b30", "#bc5090"] %}
+version: "1.0"
+type: dashboard-widget
+data:
+  id: {{ widget_id }}
+  permissions:
+    role:
+      - admin
+      - user
+  title: {{ title | json }}
+  type: livechart
+  reloadPeriod: 10000
+  dataSource:
+    kind: request
+    service: TempMon
+    method: getAll
+  livechart:
+    series:
+{%- for s in sensors %}
+      - prop: "{{ s.uuid }}"
+        label: {{ s.name | json }}
+        color: "{{ colors[loop.index0 % (colors | length)] }}"
+{%- endfor %}
+    chart:
+      window: 600
+      ticks:
+        value: "{% raw %}{{ value | tofixed(1) }}{% endraw %} {{ unit_labels.get(unit, unit) }}"

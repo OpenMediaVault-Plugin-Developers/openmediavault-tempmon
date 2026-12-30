@@ -84,7 +84,7 @@ data:
       - type: checkbox
         name: widget
         label: _("Dashboard widget")
-        hint: _("Show a gauge widget on the dashboard (ungrouped) or include in the group's combined widget.")
+        hint: _("Provide a gauge and a live chart widget for the dashboard (ungrouped) or include in the group's combined widgets.")
         value: true
       - type: checkbox
         name: chart

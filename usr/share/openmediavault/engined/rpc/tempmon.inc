@@ -119,7 +119,8 @@ class OMVRpcServiceTempMon extends \OMV\Rpc\ServiceAbstract
                     $obj['divisor']
                 );
             } catch (\Exception $e) {
-                $result[$obj['uuid']] = 0;
+                // No reading, do not report it as a real value of 0.
+                $result[$obj['uuid']] = null;
             }
         }
         return $result;
@@ -149,6 +150,9 @@ class OMVRpcServiceTempMon extends \OMV\Rpc\ServiceAbstract
         }
         $cmd = new \OMV\System\Process($scriptPath);
         $cmd->execute($output, $exitStatus);
+        if (trim($output[0] ?? '') === '') {
+            throw new \OMV\Exception("The script '%s' returned no value.", $scriptPath);
+        }
         return round((float)$output[0] / $divisor, 1);
     }
 

@@ -22,6 +22,35 @@
 {% set route_dir = '/usr/share/openmediavault/workbench/route.d' %}
 {% set nav_dir = '/usr/share/openmediavault/workbench/navigation.d' %}
 
+{# Live charts: one per ungrouped sensor and one per group. The sensors of a
+   chart share one axis, so a group with several units gets a chart per unit.
+   The widget ID must be stable and differ from the one of the gauge, which is
+   the UUID of the first sensor, so change the first digit of that UUID. #}
+{% set hex_digits = '0123456789abcdef' %}
+{% set live_widgets = [] %}
+{% for group_name, group_sensors in widget_sensors | groupby('widgetgroup') %}
+{% if group_name %}
+{% set slug = group_name | replace(' ', '-') | lower %}
+{% set units = group_sensors | groupby('unit') | list %}
+{% for unit, unit_sensors in units %}
+{% set suffix = ' (' ~ unit ~ ')' if units | length > 1 else '' %}
+{% do live_widgets.append({
+    'name': 'group-' ~ slug ~ '-' ~ (unit | replace('%', 'pct')),
+    'title': group_name ~ suffix ~ ' - Live',
+    'unit': unit,
+    'sensors': unit_sensors | list}) %}
+{% endfor %}
+{% else %}
+{% for s in group_sensors %}
+{% do live_widgets.append({
+    'name': s.uuid,
+    'title': s.name ~ ' - Live',
+    'unit': s.unit,
+    'sensors': [s]}) %}
+{% endfor %}
+{% endif %}
+{% endfor %}
+
 # Write the sensor config file consumed by the collectd exec script
 configure_tempmon_conf:
   file.managed:
@@ -93,6 +122,22 @@ configure_tempmon_widget_group_{{ slug }}:
 {% endif %}
 {% endfor %}
 
+# Generate the live chart widgets
+{% for w in live_widgets %}
+{% set first_uuid = w.sensors[0].uuid %}
+configure_tempmon_widget_live_{{ w.name }}:
+  file.managed:
+    - name: {{ widget_dir }}/tempmon-widget-live-{{ w.name }}.yaml
+    - source:
+      - salt://{{ tpldir }}/files/dashboard-widget-live.yaml.j2
+    - context:
+        widget_id: "{{ hex_digits[(first_uuid[0] | int(0, 16) + 8) % 16] }}{{ first_uuid[1:] }}"
+        title: {{ w.title | json }}
+        unit: "{{ w.unit }}"
+        sensors: {{ w.sensors | json }}
+    - template: jinja
+{% endfor %}
+
 # Remove stale widget YAML files for sensors that no longer exist or have widget disabled
 purge_stale_tempmon_widget_yaml_files:
   file.tidied:
@@ -111,6 +156,9 @@ purge_stale_tempmon_widget_yaml_files:
 {%- set slug = group_name | replace(' ', '-') | lower %}
       - "tempmon-widget-group-{{ slug }}.yaml"
 {%- endif %}
+{%- endfor %}
+{%- for w in live_widgets %}
+      - "tempmon-widget-live-{{ w.name }}.yaml"
 {%- endfor %}
 {%- endif %}
     - rmdirs: False
@@ -172,6 +220,9 @@ omv_mkworkbench:
 {%- set slug = group_name | replace(' ', '-') | lower %}
       - file: configure_tempmon_widget_group_{{ slug }}
 {%- endif %}
+{%- endfor %}
+{%- for w in live_widgets %}
+      - file: configure_tempmon_widget_live_{{ w.name }}
 {%- endfor %}
 {%- if chart_sensors %}
       - file: configure_tempmon_rrd_component
