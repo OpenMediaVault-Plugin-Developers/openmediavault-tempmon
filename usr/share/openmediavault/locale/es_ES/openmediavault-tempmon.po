@@ -3,13 +3,17 @@
 # This file is distributed under the same license as the openmediavault-tempmon package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Heather Freelig, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-tempmon\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 23:41+0000\n"
+"POT-Creation-Date: 2026-12-30 12:10+0000\n"
 "PO-Revision-Date: 2026-03-24 12:05+0000\n"
+"Last-Translator: Heather Freelig, 2026\n"
 "Language-Team: Spanish (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/es/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -18,125 +22,141 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
 msgid "Celsius (°C)"
-msgstr ""
+msgstr "Celsius (°C)"
 
 msgid "Chart"
-msgstr ""
+msgstr "Gráfico"
 
 msgid "Create"
-msgstr ""
+msgstr "Crear"
 
 msgid "Created sensor."
-msgstr ""
+msgstr "Sensor creado."
 
 msgid "Current"
-msgstr ""
+msgstr "Actual"
 
 msgid "Dashboard widget"
-msgstr ""
+msgstr "Widget del panel de control"
 
 msgid ""
 "Divide raw output by this value to get the selected unit. Use 1000 for "
 "millidegrees (e.g. thermal_zone), 1 if the script already outputs the final "
 "value."
 msgstr ""
+"Divide la salida sin procesar por este valor para obtener la unidad "
+"seleccionada. Use 1000 para miligrados (p. ej. thermal_zone), 1 si el script"
+" ya devuelve el valor final."
 
 msgid "Divisor"
-msgstr ""
+msgstr "Divisor"
 
 msgid "Docs"
-msgstr ""
+msgstr "Documentación"
 
 msgid "Edit"
-msgstr ""
+msgstr "Editar"
 
 msgid "Fahrenheit (°F)"
-msgstr ""
+msgstr "Fahrenheit (°F)"
 
 msgid "Group"
-msgstr ""
+msgstr "Grupo"
 
 msgid "Include in the performance statistics page."
-msgstr ""
+msgstr "Incluir en la página de estadísticas de rendimiento."
 
 msgid "Label shown on the dashboard widget and performance chart."
 msgstr ""
+"Etiqueta que se muestra en el widget del panel de control y en el gráfico de"
+" rendimiento."
 
 msgid "Millivolts (mV)"
-msgstr ""
+msgstr "Milivoltios (mV)"
 
 msgid ""
 "Must output a raw numeric value. Divide by the divisor below to convert it "
 "to the selected unit."
 msgstr ""
+"Debe devolver un valor numérico sin procesar. Divida por el divisor "
+"siguiente para convertirlo a la unidad seleccionada."
 
 msgid "Name"
-msgstr ""
+msgstr "Nombre"
 
 msgid "New group name"
-msgstr ""
+msgstr "Nombre del nuevo grupo"
 
 msgid "None (individual gauge)"
-msgstr ""
+msgstr "Ninguno (indicador individual)"
 
 msgid "Only letters, numbers, spaces and hyphens are allowed."
-msgstr ""
+msgstr "Solo se permiten letras, números, espacios y guiones."
 
 msgid ""
 "Path where the temperature script will be written. Example - "
 "/usr/sbin/cputemp1"
 msgstr ""
+"Ruta donde se escribirá el script de temperatura. Ejemplo - "
+"/usr/sbin/cputemp1"
 
 msgid "Percent (%)"
-msgstr ""
+msgstr "Porcentaje (%)"
 
 msgid "Performance chart"
+msgstr "Gráfico de rendimiento"
+
+msgid ""
+"Provide a gauge and a live chart widget for the dashboard (ungrouped) or "
+"include in the group's combined widgets."
 msgstr ""
 
 msgid "RPM"
-msgstr ""
+msgstr "RPM"
 
 msgid "Script"
-msgstr ""
+msgstr "Script"
 
 msgid "Script path"
-msgstr ""
+msgstr "Ruta del script"
 
 msgid ""
 "Sensors sharing the same group name are combined into one multi-reading "
 "widget and chart. Select an existing group, or leave empty and type a new "
 "name below."
 msgstr ""
-
-msgid ""
-"Show a gauge widget on the dashboard (ungrouped) or include in the group's "
-"combined widget."
-msgstr ""
+"Los sensores que comparten el mismo nombre de grupo se combinan en un único "
+"widget y gráfico de múltiples lecturas. Seleccione un grupo existente, o "
+"déjelo vacío y escriba un nombre nuevo a continuación."
 
 msgid "Temp Monitor"
-msgstr ""
+msgstr "Monitor de temperatura"
 
 msgid ""
 "Type a new group name here to create one. Overrides the selection above. Use"
 " letters, numbers, spaces and hyphens only."
 msgstr ""
+"Escriba aquí un nombre de grupo nuevo para crear uno. Anula la selección "
+"anterior. Use solo letras, números, espacios y guiones."
 
 msgid "Unit"
-msgstr ""
+msgstr "Unidad"
 
 msgid ""
 "Unit the converted value is measured in. Shown next to the reading on the "
 "dashboard, sensor list and performance chart."
 msgstr ""
+"Unidad en la que se mide el valor convertido. Se muestra junto a la lectura "
+"en el panel de control, la lista de sensores y el gráfico de rendimiento."
 
 msgid "Updated sensor."
-msgstr ""
+msgstr "Sensor actualizado."
 
 msgid "Volts (V)"
-msgstr ""
+msgstr "Voltios (V)"
 
 msgid "Widget"
-msgstr ""
+msgstr "Widget"
 
 msgid "omv-extras.org wiki"
-msgstr ""
+msgstr "Wiki de omv-extras.org"
